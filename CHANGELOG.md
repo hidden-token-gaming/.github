@@ -5,6 +5,10 @@ All notable changes to the org-level `.github` repository are documented here. T
 
 ## [Unreleased]
 
+### Fixed
+
+- docs/project-management.md links pm-framework on GitLab (`gitlab.jomkz.com/mkzsystems/pm-framework`); its GitHub repository has been deleted.
+
 ### Added
 
 - **`htg-assets`** joins `project.yml` with three components (`art`, `tools`, `docs`): the new private repo for official game art and each game's identity research, one directory per game, starting with WARDOGS. Its labels and milestones come from the sync; it has `PROJECT_ADMIN_TOKEN` and is on the earth runners (`HTG_RUNS_ON`) like the other private repos. docs/project-management.md lists it with the others.

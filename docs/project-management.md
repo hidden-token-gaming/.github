@@ -2,7 +2,7 @@
 
 How work across the `hidden-token-gaming` repos is planned, tracked and prioritised. It follows
 the GitHub-native **pm-framework** v1.0, org edition, from
-[mkzsystems/pm-framework](https://github.com/mkzsystems/pm-framework), with one deviation:
+[mkzsystems/pm-framework](https://gitlab.jomkz.com/mkzsystems/pm-framework), with one deviation:
 a **single org-level spec covers every repo** (below).
 
 The desired state lives in [`.github/project.yml`](../.github/project.yml):
