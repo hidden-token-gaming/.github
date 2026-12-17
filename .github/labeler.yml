@@ -1,4 +1,5 @@
-# Path → component:* label for PRs (actions/labeler v7). Components are declared in project.yml.
+# Path → component:* label for PRs (actions/labeler v7). The components were declared in the PM
+# spec, which moved to GitLab with the planning (hidden-token-gaming/plan, 2026-12-17).
 component:ci:
   - changed-files:
       - any-glob-to-any-file:
@@ -6,7 +7,6 @@ component:ci:
           - .github/ISSUE_TEMPLATE/**
           - .github/PULL_REQUEST_TEMPLATE.md
           - .github/labeler.yml
-          - .github/dependabot.yml
           - CODE_OF_CONDUCT.md
           - CONTRIBUTING.md
           - SECURITY.md
@@ -15,14 +15,9 @@ component:ci:
 component:pm:
   - changed-files:
       - any-glob-to-any-file:
-          - .github/project.yml
           - .github/rulesets/**
-          - scripts/project-sync.sh
-          - scripts/project_sync.py
-          - docs/project-management.md
 component:docs:
   - changed-files:
       - any-glob-to-any-file:
           - profile/**
           - README.md
-          - docs/**

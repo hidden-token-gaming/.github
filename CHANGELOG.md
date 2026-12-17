@@ -5,6 +5,10 @@ All notable changes to the org-level `.github` repository are documented here. T
 
 ## [Unreleased]
 
+### Removed
+
+- **The planning moved to GitLab** as `hidden-token-gaming/plan` (2026-12-17; pinned issue #68), with every issue under its number: the board automation (`add-to-project.yml`, `board-status.yml`, `project-add.yml`), the PM spec (`.github/project.yml`) and its scripts (`project_sync.py`, `board_status.py`, `scripts.yml`), `docs/project-management.md`, the Epic, Feature, Task and Spike issue forms, Dependabot, and the `site` ruleset (`site` is archived). What stays is the organization's front page: the profile, the community health files, the bug form, the PR template, and this repository's own PR checks, which its `main` ruleset requires. The README says so.
+
 ### Fixed
 
 - docs/project-management.md links pm-framework on GitLab (`gitlab.jomkz.com/mkzsystems/pm-framework`); its GitHub repository has been deleted.
